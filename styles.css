@@ -1,0 +1,47 @@
+#aboutme
+{}
+
+#skillset
+{}
+
+#projects
+{}
+
+#contact
+{}
+
+nav ul {
+    display: flex;
+    position: sticky;
+    gap: 25px;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+
+
+.agrave {
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+  
+}
+
+li {
+    background-color: aqua;
+}
+
+img {
+    justify-content: center;
+}
+
+.logo {
+   display: inline-block;
+    border: 15px ridge aquamarine;
+    padding: 15px;
+    margin: auto;
+    
+}
