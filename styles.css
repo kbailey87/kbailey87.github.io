@@ -1,14 +1,16 @@
-#aboutme
-{}
 
-#skillset
-{}
 
-#projects
-{}
 
-#contact
-{}
+
+nav {
+    grid-area: nav;
+}
+
+aside {
+    grid-area: aside;
+    max-width: 33%;
+}
+
 
 nav ul {
     display: flex;
@@ -16,11 +18,48 @@ nav ul {
     gap: 25px;
 }
 
-h1 {
+div {
+    grid-area: div;
+    font-style: italic;
+    font-weight: 800;
     font-size: 60px;
+    max-width: 33%;
+    text-align: center;
+
 }
 
+h1 {
+    font-size: 60px;
+    grid-area: h1;
+}
 
+main {
+    grid-area: main;
+    border: 25px ridge #e09853;
+    padding: 15px;
+    margin: auto;
+    max-width: 33%;
+    
+   
+}
+
+footer {
+    grid-area: footer;
+}
+
+section {
+    grid-area: section;
+}
+
+.flex {
+    display: grid;
+    grid-template-areas: 
+    "nav h1 h2"
+    "aside main div"
+    "footer footer footer";
+    background-color: #f1ede4;
+    color: #1b1507;
+}
 
 .agrave {
   font-family: "Agrave Pro", cursive;
@@ -38,10 +77,16 @@ img {
     justify-content: center;
 }
 
-.logo {
-   display: inline-block;
-    border: 15px ridge aquamarine;
-    padding: 15px;
+.regdiv {
+    font-size: medium;
+    text-decoration: none;
+    clear: both;
     margin: auto;
-    
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    font-weight: 400;
+    background-color: #dbd198;
 }
