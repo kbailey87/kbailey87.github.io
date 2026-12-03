@@ -2,35 +2,22 @@
 
 
 
-nav {
-    grid-area: nav;
-}
-
-aside {
-    grid-area: aside;
-    max-width: 33%;
-}
-
 
 nav ul {
-    display: flex;
     position: sticky;
-    gap: 25px;
+    margin: 10px;
 }
 
-div {
-    grid-area: div;
-    font-style: italic;
-    font-weight: 800;
-    font-size: 60px;
-    max-width: 33%;
-    text-align: center;
 
-}
+
 
 h1 {
     font-size: 60px;
-    grid-area: h1;
+
+}
+
+aside div section p {
+    display: none;
 }
 
 main {
@@ -38,7 +25,7 @@ main {
     border: 25px ridge #e09853;
     padding: 15px;
     margin: auto;
-    max-width: 33%;
+    max-width: 30%;
     
    
 }
@@ -46,6 +33,9 @@ main {
 footer {
     grid-area: footer;
 }
+
+@media screen and (min-width: 600px) {
+    
 
 section {
     grid-area: section;
@@ -89,4 +79,36 @@ footer {
     text-align: center;
     font-weight: 400;
     background-color: #dbd198;
+}
+
+nav {
+    grid-area: nav;
+}
+
+div {
+    grid-area: div;
+    font-style: italic;
+    font-weight: 800;
+    font-size: 60px;
+    max-width: 30%;
+    text-align: center;
+
+}
+
+
+aside {
+    grid-area: aside;
+    max-width: 40%;
+}
+
+h1 {
+    font-size: 60px;
+    grid-area: h1;
+}
+
+nav ul {
+    display: flex;
+    position: sticky;
+    gap: 25px;
+}
 }
