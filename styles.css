@@ -2,6 +2,15 @@
 
 
 
+.flex {
+    display: grid;
+    grid-template-areas: 
+    "nav h1 h2"
+    "aside main section"
+    "footer footer footer";
+    background-color: #f1ede4;
+    color: #1b1507;
+}
 
 nav ul {
     position: sticky;
@@ -11,31 +20,34 @@ nav ul {
 
 
 
-h1 {
-    font-size: 60px;
 
-}
 
 aside div section p {
     display: none;
 }
 
-main {
-    grid-area: main;
-    border: 25px ridge #e09853;
-    padding: 15px;
-    margin: auto;
-    max-width: 30%;
-    
+
+
+@media screen and (min-width: 600px) {
+}  
+
+.regdiv {
+    font-size: medium;
+    text-decoration: none;
    
 }
 
-footer {
-    grid-area: footer;
+
+li {
+    background-color: aqua;
 }
 
-@media screen and (min-width: 600px) {
-    
+nav ul {
+    display: flex;
+    position:sticky;
+    font-size: 15px;
+    gap: 20px;
+}
 
 section {
     grid-area: section;
@@ -45,7 +57,7 @@ section {
     display: grid;
     grid-template-areas: 
     "nav h1 h2"
-    "aside main div"
+    "aside main section"
     "footer footer footer";
     background-color: #f1ede4;
     color: #1b1507;
@@ -59,20 +71,11 @@ section {
   
 }
 
-li {
-    background-color: aqua;
-}
-
-img {
-    justify-content: center;
-}
 
 .regdiv {
     font-size: medium;
     text-decoration: none;
-    clear: both;
-    margin: auto;
-    text-align: center;
+   
 }
 
 footer {
@@ -85,13 +88,13 @@ nav {
     grid-area: nav;
 }
 
-div {
-    grid-area: div;
+section {
+    grid-area: section;
     font-style: italic;
     font-weight: 800;
     font-size: 60px;
     max-width: 30%;
-    text-align: center;
+    text-align: right;
 
 }
 
@@ -110,5 +113,99 @@ nav ul {
     display: flex;
     position: sticky;
     gap: 25px;
+}
+
+main {
+    grid-area: main;
+    margin: auto;
+    
+}
+footer {
+    grid-area: footer;
+}
+
+h1 {
+    font-size: 60px;
+    grid-area: h1;
+}
+}
+
+@media screen and )min-width992px) {
+section {
+    grid-area: section;
+}
+
+.flex {
+    display: grid;
+    grid-template-areas: 
+    "nav h1 h2"
+    "aside main section"
+    "footer footer footer";
+    background-color: #f1ede4;
+    color: #1b1507;
+}
+
+.agrave {
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: bolder;
+  font-style: normal;
+  
+}
+
+
+
+
+footer {
+    text-align: center;
+    font-weight: 400;
+    background-color: #dbd198;
+}
+
+nav {
+    grid-area: nav;
+}
+
+section {
+    grid-area: section;
+    font-style: italic;
+    font-weight: 800;
+    font-size: 60px;
+    max-width: 30%;
+    text-align: right;
+
+}
+
+
+aside {
+    grid-area: aside;
+    max-width: 40%;
+}
+
+h1 {
+    font-size: 60px;
+    grid-area: h1;
+    background-color: #1b1507
+    ;
+}
+
+nav ul {
+    display: flex;
+    position: sticky;
+    gap: 25px;
+}
+
+main {
+    grid-area: main;
+    margin: auto;
+    
+}
+footer {
+    grid-area: footer;
+}
+
+h1 {
+    font-size: 60px;
+    grid-area: h1;
 }
 }
