@@ -29,7 +29,7 @@ aside div section p {
 
 
 @media screen and (min-width: 600px) {
-}  
+
 
 .regdiv {
     font-size: medium;
@@ -130,7 +130,7 @@ h1 {
 }
 }
 
-@media screen and )min-width992px) {
+@media screen and (min-width992px) {
 section {
     grid-area: section;
 }
