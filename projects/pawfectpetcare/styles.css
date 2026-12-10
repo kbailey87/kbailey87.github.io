@@ -1,0 +1,46 @@
+.background {
+    image-rendering: auto ;
+}
+
+
+.card-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 30px;
+}
+
+.carousel {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+
+.carousel-item img {
+    height: 450px;
+    object-fit: cover;
+}
+
+p,
+h5,
+h4 {
+    background-color: rgb(239, 4, 243);
+    text-align: center;
+}
+
+.card-row .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.navbar {
+    position: sticky;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img { height: 250px; }
